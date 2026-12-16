@@ -21,7 +21,7 @@ Active founder-led studio. The website at [zolvane.com](https://zolvane.com) is 
 
 ## Tools and platforms
 
-WordPress · WooCommerce · Hostinger · Kali Linux · Python · SQL · AI-assisted research and prototyping, always with human review
+WordPress · WooCommerce · Hostinger · Kali Linux · Python · SQL
 
 ## Role
 
